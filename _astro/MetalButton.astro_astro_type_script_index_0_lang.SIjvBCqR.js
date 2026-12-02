@@ -1,0 +1,1 @@
+import{t as e}from"./liquid-metal.BMioyV3R.js";var t=matchMedia(`(prefers-reduced-motion: reduce)`).matches;document.querySelectorAll(`[data-metal-btn] [data-metal]`).forEach(n=>{if(!n.dataset.mounted){n.dataset.mounted=`1`;try{e(n,{speed:t?0:.4,repetition:1.5,softness:.4})}catch{}}});

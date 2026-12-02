@@ -1,0 +1,1 @@
+import{t as e}from"./gsap.BHS3Flg1.js";import{t}from"./ScrollTrigger.el9mRxnR.js";e.registerPlugin(t);var n=document.querySelectorAll(`[data-explore] [data-card]`);n.length&&!matchMedia(`(prefers-reduced-motion: reduce)`).matches&&e.from(n,{y:32,autoAlpha:0,duration:1,stagger:.08,ease:`expo.out`,scrollTrigger:{trigger:`[data-explore]`,start:`top 80%`}});
